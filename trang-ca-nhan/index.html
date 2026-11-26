@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lý lịch cá nhân - Nguyễn Văn A</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 30px 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            padding: 40px 30px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            color: #fff;
+            flex-wrap: wrap;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            object-fit: cover;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            background: #ddd;
+        }
+
+        .header-info h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .header-info .subtitle {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+
+        /* ===== NỘI DUNG ===== */
+        .content {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding-bottom: 25px;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #4facfe;
+            font-size: 22px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2::before {
+            content: "▸";
+            color: #764ba2;
+            font-size: 26px;
+        }
+
+        /* Bảng thông tin */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .info-table td:first-child {
+            font-weight: 600;
+            color: #555;
+            width: 160px;
+        }
+
+        /* Danh sách sở thích */
+        .hobby-list {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+
+        .hobby-list li {
+            background: linear-gradient(135deg, #4facfe, #764ba2);
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Media boxes */
+        .media-box {
+            background: #f8f9ff;
+            padding: 15px;
+            border-radius: 12px;
+            border-left: 4px solid #4facfe;
+        }
+
+        audio, video {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Liên hệ */
+        .contact a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .header-info h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ===== HEADER ===== -->
+    <div class="header">
+        <img src="avatar.jpg" alt="Ảnh đại diện Trầm Thành Long" class="avatar">
+        <div class="header-info">
+            <h1>Trầm Thành Long</h1>
+            <p class="subtitle">🎓 Học sinh lớp 12A1 — THPT Nguyễn Trung Trực 2</p>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <!-- ===== GIỚI THIỆU ===== -->
+        <section>
+            <h2>Giới thiệu bản thân</h2>
+            <p>Xin chào! Mình là <strong>Trầm Thành Long</strong>, học sinh lớp 12A1, Trường THPT Nguyễn Trung Trực 2. 
+            Mình yêu thích môn Tin học, đặc biệt là lập trình web và game. 
+            Mục tiêu của mình là thi đỗ vào ngành khoa học máy tính.
+			sở thích của mình là nghe nhạc,chơi game,coding nhẹ để giải trí.
+			mình cũng thường xuyên tập kháng lực tại nhà.</p>
+        </section>
+
+        <!-- ===== THÔNG TIN LÝ LỊCH ===== -->
+        <section>
+            <h2>Thông tin lý lịch</h2>
+            <table class="info-table">
+                <tr><td>Họ và tên</td><td>Trầm Thành Long</td></tr>
+                <tr><td>Ngày sinh</td><td>20/04/2009</td></tr>
+                <tr><td>Giới tính</td><td>Nam</td></tr>
+                <tr><td>Quê quán</td><td>Long Xuyên,An Giang</td></tr>
+                <tr><td>Trường</td><td>THPT Nguyễn Trung Trực 2</td></tr>
+                <tr><td>Lớp</td><td>12A1</td></tr>
+            </table>
+        </section>
+
+        <!-- ===== SỞ THÍCH ===== -->
+        <section>
+            <h2>Sở thích</h2>
+            <ul class="hobby-list">
+                <li>🎮 chơi game (extraction shooter,rythm games,nói chung là game phản xạ)</li>
+                <li>🎵  nghe nhạc (rock,metal,mix piano,chill jazz-like)</li>
+                <li>💻 Lập trình (flappy bird,dạng game dungeon cơ bản)</li>
+            </ul>
+        </section>
+
+        <!-- ===== AUDIO ONLINE ===== -->
+        <section>
+            <h2>Bài hát mình thích</h2>
+            <div class="media-box">
+                <p>Bài hát mình thích nghe khi học bài :</p>
+                <audio controls>
+                    <source src="music.mp3" type="audio/mpeg">
+					Trình duyệt của bạn không hỗ trợ audio rồi =(
+                </audio>
+            </div>
+        </section>
+
+        <!-- ===== IFRAME YOUTUBE ===== -->
+        <section>
+            <h2>Video idol guitar của mình</h2>
+            <div class="media-box">
+                <p>Nhúng video YouTube bằng thẻ iframe:</p>
+                <iframe 
+                    src="https://www.youtube.com/embed/DRfzittQ4Wc?si=LgJsj14ePV9ekchB"
+                    title="1 trong các Video YouTube mình thích"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- ===== LIÊN HỆ ===== -->
+        <section class="contact">
+            <h2>Liên hệ</h2>
+            <p>📧 Email: <a href="mailto:tramthanhlong09@gmail.com">tramthanhlong09@gmail.com</a></p>
+            <p>📘 Facebook: <a href="https://www.facebook.com/LongTram" target="_blank">facebook.com/LongTram</a></p>
+        </section>
+
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div class="footer">
+        © 2025 — Trang lý lịch cá nhân của Trầm Thành Long
+    </div>
+
+</div>
+
+</body>
+</html>
